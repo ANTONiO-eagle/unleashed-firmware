@@ -180,10 +180,10 @@ static const Icon* loader_menu_category_icon(LoaderMenu* menu, size_t index) {
     for(size_t i = 0; i < FLIPPER_EXTERNAL_APPS_COUNT; ++i) {
         if(loader_menu_category_contains(path, FLIPPER_EXTERNAL_APPS[i].path)) return FLIPPER_EXTERNAL_APPS[i].icon;
     }
-    if(strcasecmp(name, "Bluetooth") == 0) return &A_HybridusBluetooth_14;
-    if(strcasecmp(name, "Games") == 0) return &A_HybridusGames_14;
-    if(strcasecmp(name, "Media") == 0) return &A_HybridusMedia_14;
-    if(strcasecmp(name, "Scripts") == 0) return &A_HybridusScripts_14;
+    if(strcasecmp(name, "Bluetooth") == 0) return &A_BluetoothCategory_14;
+    if(strcasecmp(name, "Games") == 0) return &A_GamesCategory_14;
+    if(strcasecmp(name, "Media") == 0) return &A_MediaCategory_14;
+    if(strcasecmp(name, "Scripts") == 0) return &A_ScriptsCategory_14;
     {
         // User-added folders get distinct numbered pixel tiles, not the Apps icon.
         uint8_t* pixels = menu->fallback_pixels + index * 29;
